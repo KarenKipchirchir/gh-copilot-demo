@@ -3,7 +3,7 @@ var router = express.Router();
 require("dotenv").config();
 const axios = require("axios");
 
-const ApiHttpHost = process.env.API_HTTP_PORT || "localhost:3000";
+const ApiHttpHost = process.env.API_HTTP_PORT || "localhost:3001";
 const AlbumService = process.env.ALBUM_API_NAME || "album-api";
 const Background = process.env.BACKGROUND_COLOR || "black";
 
