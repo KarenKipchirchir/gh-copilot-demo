@@ -72,11 +72,11 @@ function validateAlbum(req, res, next) {
   }
 
   // Additional business logic validation
-  if (body.title && body.title.trim().length === 0) {
+  if (body.title && typeof body.title === 'string' && body.title.trim().length === 0) {
     errors.push('title cannot be empty');
   }
 
-  if (body.artist && body.artist.trim().length === 0) {
+  if (body.artist && typeof body.artist === 'string' && body.artist.trim().length === 0) {
     errors.push('artist cannot be empty');
   }
 
